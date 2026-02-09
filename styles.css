@@ -1,0 +1,30 @@
+body {
+    background-color: #393E46;
+    text-align: center;
+
+}
+
+h1 {
+    margin: 30px;
+    font-size: 4rem;
+    color: #4ECCA3;
+}
+
+.container {
+    width: 70%;
+    margin: auto;
+}
+
+.dice {
+    display: inline-block;
+    text-align: center;
+}
+
+p {
+    font-size: 2rem;
+    color: #4ECCA3;
+}
+
+img {
+    width: 80%;
+}
